@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>প্রবাসী সার্ভিস হাব - চূড়ান্ত পেশাদার পোর্টাল 🌐✅</title>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@400;600;700;800&family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            /* 🌈 কালার প্যালেট: সাদা ব্যাকগ্রাউন্ড এবং উজ্জ্বল অ্যাকসেন্ট 🌈 */
+            --white-bg: #FFFFFF; /* সাদা ব্যাকগ্রাউন্ড */
+            --primary-text: #1F2837; /* গাঢ় টেক্সট */
+            
+            --accent-vibrant: #FF7F50; /* উজ্জ্বল কমলা (অক্ষত) */
+            --accent-secondary: #FF1493; /* হট পিংক/ডিপ পিংক (অক্ষত) */
+            --gradient-start: #FF7F50; /* কমলা */
+            --gradient-end: #00FFFF; /* অ্যাকোয়া */
+            
+            --light-page-bg: #F0F2F5; /* পেজের হালকা ধূসর ব্যাকগ্রাউন্ড */
+            --card-shadow: 0 4px 15px rgba(0, 0, 0, 0.15); 
+            --card-hover-shadow: 0 15px 40px rgba(255, 140, 0, 0.4); 
+        }
+
+        body {
+            font-family: 'Baloo Da 2', 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--light-page-bg);
+            color: var(--primary-text);
+            text-align: center;
+            line-height: 1.6;
+            overflow-x: hidden;
+            
+            /* হেডারের দূরত্ব অপরিবর্তিত রাখা হলো */
+            padding-top: 150px; 
+        }
+        
+        /* --- 🖼️ কার্ড স্টাইল হেডার কন্টেইনার (ফিক্সড করা হয়েছে) --- */
+        .header-container {
+            max-width: 900px; 
+            margin: 0 auto;
+            padding: 0 10px;
+
+            /* 🔥 ফিক্সড পজিশন 🔥 */
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000; 
+            
+            /* হেডার কার্ডের উপরে ও নিচে স্পেস তৈরি করা হলো */
+            padding-top: 20px;
+            padding-bottom: 20px; 
+            
+            /* ✅ অতিরিক্ত ব্যাকগ্রাউন্ড রিমুভ করা হলো (transparent) ✅ */
+            background-color: transparent; 
+        }
+
+        /* --- ✨ হেডারের ডিজাইন: সাদা কার্ড + অ্যানিমেটেড বর্ডার ✨ --- */
+        header {
+            background-color: var(--white-bg); 
+            color: var(--primary-text);
+            padding: 15px 15px; 
+            margin: 0 auto; 
+            
+            border-radius: 20px; 
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15); 
+            
+            position: relative;
+            overflow: hidden; 
+            z-index: 1;
+        }
+        
+        /* 🔥 অ্যানিমেটেড গ্রেডিয়েন্ট বর্ডার এফেক্ট 🔥 */
+        header::after {
+            content: '';
+            position: absolute;
+            top: -5px;
+            left: -5px;
+            right: -5px;
+            bottom: -5px;
+            background: linear-gradient(45deg, var(--accent-secondary), var(--accent-vibrant), var(--gradient-end), var(--accent-secondary));
+            background-size: 400% 400%;
+            z-index: -1;
+            border-radius: 25px; 
+            opacity: 0.8;
+            filter: blur(5px);
+            animation: borderAnimation 8s linear infinite; 
+        }
+        
+        @keyframes borderAnimation {
+            0% {
+                background-position: 0% 50%;
+            }
+            100% {
+                background-position: 100% 50%;
+            }
+        }
+
+        header h1 {
+            margin: 0;
+            font-family: 'Roboto', sans-serif; 
+            font-size: 1.8em; 
+            font-weight: 900; 
+            
+            /* ✅ সমাধান: প্রধান টেক্সট সাদা করা হলো ✅ */
+            color: #FFFFFF; 
+            
+            /* নিওন গ্লো এফেক্ট: সাদা টেক্সটকে উজ্জ্বল করে তুলবে */
+            text-shadow: 0 0 5px var(--accent-vibrant), 0 0 10px var(--accent-secondary); 
+            position: relative;
+            z-index: 2;
+            letter-spacing: 0.5px; 
+            line-height: 1.2;
+        }
+        
+        header p {
+            margin-top: 5px; 
+            font-size: 0.9em; 
+            color: var(--accent-secondary); 
+            font-weight: 700;
+            position: relative;
+            z-index: 2;
+            letter-spacing: 0.5px;
+            font-family: 'Roboto', sans-serif;
+            text-transform: uppercase;
+        }
+        
+        /* --- সার্ভিস গ্রিড ও কার্ডের স্টাইল (সম্পূর্ণ অক্ষত) --- */
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); 
+            justify-content: center;
+            padding: 10px 10px; 
+            gap: 15px; 
+            max-width: 1000px; 
+            margin: 0 auto;
+        }
+        
+        @media (max-width: 600px) {
+            .service-grid {
+                grid-template-columns: repeat(2, 1fr); 
+                gap: 10px; 
+                padding: 10px 5px; 
+            }
+        }
+        
+        .service-card {
+            background-color: var(--white-bg); 
+            border: none;
+            border-radius: 20px; 
+            box-shadow: var(--card-shadow); 
+            padding: 15px 10px; 
+            transition: transform 0.3s ease, box-shadow 0.3s ease; 
+            cursor: pointer;
+            text-decoration: none;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 150px; 
+            position: relative;
+            z-index: 1;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px) scale(1.02); 
+            box-shadow: var(--card-hover-shadow); 
+            border: 2px solid #FF8C00; 
+            z-index: 2;
+        }
+
+        .service-card img {
+            max-width: 90%;
+            height: 70px; 
+            width: auto;
+            object-fit: contain; 
+            margin-bottom: 10px; 
+            border-radius: 10px; 
+            filter: none; 
+        }
+
+        .service-card p {
+            font-weight: 700;
+            color: #0A3A5F; 
+            margin: 0;
+            font-size: 0.95em; 
+            text-transform: capitalize;
+            line-height: 1.2;
+        }
+
+        /* --- ✨ ফুটার: সাদা কার্ড + অ্যানিমেটেড বর্ডার (নন-ফিক্সড) ✨ --- */
+        footer {
+            background-color: var(--white-bg); 
+            color: var(--primary-text); 
+            padding: 10px 15px; 
+            margin: 30px auto 20px; 
+            max-width: 900px; 
+            font-size: 0.8em; 
+            border-radius: 20px; 
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+            
+            position: relative;
+            overflow: hidden; 
+            z-index: 1;
+        }
+
+        /* 🔥 অ্যানিমেটেড গ্রেডিয়েন্ট বর্ডার এফেক্ট 🔥 */
+        footer::after {
+            content: '';
+            position: absolute;
+            top: -5px;
+            left: -5px;
+            right: -5px;
+            bottom: -5px;
+            background: linear-gradient(135deg, var(--accent-vibrant), var(--accent-secondary), var(--gradient-end), var(--accent-vibrant));
+            background-size: 400% 400%;
+            z-index: -1;
+            border-radius: 25px;
+            opacity: 0.8;
+            filter: blur(5px);
+            animation: borderAnimationReverse 10s linear infinite; 
+        }
+        
+        @keyframes borderAnimationReverse {
+            0% {
+                background-position: 100% 50%;
+            }
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+        
+        footer p {
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+            position: relative;
+            z-index: 2;
+        }
+        
+        footer strong {
+            color: var(--accent-vibrant); 
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+    <div class="header-container">
+        <header>
+            <h1>༊প্রবাসী✈সেবা কেন্দ্র᭄</h1>
+            <p>আপনার সকল প্রয়োজনীয় সেবা এখন এক ক্লিকেই, দ্রুত ও নির্ভরযোগ্য!</p>
+        </header>
+    </div>
+
+    <main class="service-grid">
+        </main>
+
+    <footer>
+        <p>ডিজাইন ও ডেভেলপমেন্ট: প্রবাসী সার্ভিস হাব। একটি **হেল্পফুল উদ্যোগ**।</p>
+    </footer>
+
+    <script>
+        // সার্ভিসের তালিকা ও আপনার দেওয়া নিশ্চিত ইমেজ লিংক (অক্ষত)
+        const services = [
+            { name: "আল-জাওয়াজাত (পাসপোর্ট)", image: "https://i.postimg.cc/MZb4KpBb/image-search-1762555470514.jpg", url: "https://www.absher.sa/wps/portal/individuals/Home/homepublic/" },
+            { name: "আবশার (Absher)", image: "https://i.postimg.cc/SsNH80CD/download-2.jpg", url: "https://www.absher.sa/" },
+            { name: "মুকেম (Muqeem)", image: "https://i.postimg.cc/15jR3BxT/image-search-1762550138826.jpg", url: "https://muqeem.sa/" },
+            { name: "নাফাদ (Nafath)", image: "https://i.postimg.cc/C19TVPn3/image-search-1762549838585.png", url: "https://apd.gov.sa/en/signin/nafath" },
+            { name: "কিওয়া (QIWA)", image: "https://i.postimg.cc/wjqrn84S/image-search-1762549764200.jpg", url: "https://qiwa.sa/" },
+            { name: "আল-রাজী ব্যাংক", image: "https://i.postimg.cc/GmgXNByY/image-search-1762549892538.jpg", url: "https://www.alrajhibank.com.sa/" },
+            { name: "সিহাতী (Sehhaty)", image: "https://i.postimg.cc/wBsQGwHy/image-search-1762550117552.jpg", url: "https://www.moh.gov.sa/en/eServices/Sehhaty/Pages/default.aspx" },
+            { name: "বিএমইটি প্রশিক্ষণ", image: "https://i.postimg.cc/zXbvW6F9/image-search-1762550234561.jpg", url: "https://training.oep.gov.bd/login" },
+            { name: "মন্ত্রণালয় (MOI)", image: "https://i.postimg.cc/YSsqhxmQ/image-search-1762553212895.jpg", url: "https://www.moi.gov.sa/" },
+            { name: "MOHRE (মুনিস)", image: "https://i.postimg.cc/cHG1RLXy/logo-ar.png", url: "https://www.mohre.gov.ae/en/" },
+            { name: "পররাষ্ট্র মন্ত্রণালয় (MOFA)", image: "https://i.postimg.cc/0NfXftCD/image-search-1762554440678.jpg", url: "https://www.mofa.gov.sa/en/" },
+            { name: "বাংলাদেশ ই-পাসপোর্ট", image: "https://i.postimg.cc/xdThWD8s/image-search-1762554617453.jpg", url: "https://www.epassport.gov.bd/" }, 
+            { name: "হেলথ ইন্স্যুরেন্স", image: "https://i.postimg.cc/kgjfRVMN/image-search-1762554720505.png", url: "https://www.chi.gov.sa/" },
+            { name: "বিমান বাংলাদেশ", image: "https://i.postimg.cc/8PpRd10w/image-search-1762554838800.png", url: "https://www.biman-airlines.com/" },
+            { name: "রেসিডেন্ট পারমিট (ইকামা)", image: "https://i.postimg.cc/SsNH80CD/download-2.jpg", url: "https://www.absher.sa/wps/portal/individuals/Home/homepublic/" },
+        ];
+
+        const serviceGrid = document.querySelector('.service-grid');
+
+        function createServiceCard(service) {
+            const card = document.createElement('a');
+            card.href = service.url;
+            card.target = "_blank";
+            card.classList.add('service-card');
+            
+            const image = document.createElement('img');
+            image.src = service.image; 
+            image.alt = service.name + " লোগো";
+            
+            const name = document.createElement('p');
+            name.textContent = service.name;
+            
+            card.appendChild(image);
+            card.appendChild(name);
+            
+            serviceGrid.appendChild(card);
+        }
+
+        services.forEach(createServiceCard);
+    </script>
+</body>
+</html>
